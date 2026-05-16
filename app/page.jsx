@@ -410,6 +410,16 @@ export default function Home() {
                 </select>
               </label>
               <label className="wide">
+                Expected arrival time
+                <input
+                  type="time"
+                  name="expected-arrival-time"
+                  min="08:00"
+                  max="18:00"
+                  required
+                />
+              </label>
+              <label className="wide">
                 Notes
                 <textarea
                   name="notes"
